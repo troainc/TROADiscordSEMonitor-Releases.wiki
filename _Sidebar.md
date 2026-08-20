@@ -20,7 +20,7 @@
 
 * [[Updating]]
 * [[Troubleshooting]]
-* [[FAQ]]
+* [[Frequently-Asked-Questions]]
 
 ### Releases
 
